@@ -1,0 +1,6 @@
+id=patch-inline-trackmotion
+name=Patch Inline TrackMotion
+version=v1.0
+versionCode=1
+author=lanrhyme
+description=Patches inlined trackMotion in enqueueDispatchEntryLocked to disable stylus-hover touch blocking
